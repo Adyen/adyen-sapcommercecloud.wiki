@@ -4,16 +4,16 @@ One integration gives you access to all features of the Adyen payments platform
 
 
 ## Supported versions
-If you want to offer PayPal as a payment method, you have to use add-on version [7.1.0](https://docs-admin.is.adyen.com/plugins/hybris/release-notes#releaseNote=2020-09-22-sap-commerce-(hybris)-7.1.0) or later.
+If you want to offer PayPal as a payment method, you have to use plugin version [7.1.0](https://docs-admin.is.adyen.com/plugins/hybris/release-notes#releaseNote=2020-09-22-sap-commerce-(hybris)-7.1.0) or later.
 
-This documentation reflects the latest version of the add-on. You can find the latest version on [GitHub](https://github.com/Adyen/adyen-hybris/tree/master). Our add-on supports the following:
+This documentation reflects the latest version of the plugin. You can find the latest version on [GitHub](https://github.com/Adyen/adyen-hybris/tree/master). Our plugin supports the following:
 
 SAP version 6.0 or later.
-SAP version 1905 (only available in add-on version 6.4.0 or later).
-We cannot offer support if you are not using the default SAP checkout. We do not recommend customizing the add-on, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
+SAP version 1905 (only available in plugin version 6.4.0 or later).
+We cannot offer support if you are not using the default SAP checkout. We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
 
 Keep track of the custom code added to your integration.
-Create an issue on [GitHub](https://github.com/Adyen/adyen-hybris/issues) if you want to suggest a new feature for the add-on.
+Create an issue on [GitHub](https://github.com/Adyen/adyen-hybris/issues) if you want to suggest a new feature for the plugin.
 
 ## Features
 - **Credit cards**: accept credit card payments on your website and mobile application, without redirecting to an external website. Sensitive cardholder data is collected securely using our [Card Component](https://docs-admin.is.adyen.com/payment-methods/cards/web-component), which reduces your [PCI DSS-compliance](https://docs-admin.is.adyen.com/get-started-with-adyen/payment-glossary#pci-compliance) requirements.
@@ -26,9 +26,9 @@ Create an issue on [GitHub](https://github.com/Adyen/adyen-hybris/issues) if you
 
 ## Supported payment methods
 
-Below is a list of payment methods supported in the latest version of the add-on.
-_Our add-on currently does not support express payment methods, where the Pay button is on the product page._
-If you want a new payment method to be added to our add-on, open an issue on [GitHub](https://github.com/Adyen/adyen-hybris/issues).
+Below is a list of payment methods supported in the latest version of the plugin.
+_Our plugin currently does not support express payment methods, where the Pay button is on the product page._
+If you want a new payment method to be added to our plugin, open an issue on [GitHub](https://github.com/Adyen/adyen-hybris/issues).
 
 ### Add payment methods to your account
 Before you can use new payment methods, you need to add them to your account:
@@ -189,9 +189,9 @@ While you wait for your application for a live account to be approved, you can [
 If your application is approved, follow our [go-live checklist](https://docs-admin.is.adyen.com/plugins/hybris/go-live-checklist) to make sure you've got everything set up correctly.
 
 ## Set-up the plugin
-To use the Adyen payments add-on for SAP Commerce, you need to install the add-on and configure it in your SAP back office and in the Adyen [Customer Area](https://ca-test.adyen.com/).
+To use the Adyen payments plugin for SAP Commerce, you need to install the plugin and configure it in your SAP back office and in the Adyen [Customer Area](https://ca-test.adyen.com/).
 
-Adyen's payments add-on for SAP Commerce is open-source and available on [GitHub](https://github.com/Adyen/adyen-hybris/tree/master). To install it:
+Adyen's payments plugin for SAP Commerce is open-source and available on [GitHub](https://github.com/Adyen/adyen-hybris/tree/master). To install it:
 
 1. Download the latest version available on [GitHub](https://github.com/Adyen/adyen-hybris/tree/master).
 2. Copy the files to: **${HYBRIS_BIN_DIR} > Custom > [YourHybrisInstallationFolder].**
@@ -219,7 +219,7 @@ If you are using **yacceleratorfulfilment (b2c_acc recipe for 6.x and b2c_acc_pl
 5. Modify the config/local.properties file:
 * Append ,/[^/]+(/[^?]*)+(adyen-response)$,/adyen(/[^?]*)+$ to the csrf.allowed.url.patterns value.
 * Add is3DS2allowed = true.
-6. Install the Adyen add-on into your existing storefront template:
+6. Install the Adyen plugin into your existing storefront template:
 `cd bin/platform`
 
 `. ./setantenv.sh`
@@ -228,10 +228,10 @@ If you are using **yacceleratorfulfilment (b2c_acc recipe for 6.x and b2c_acc_pl
 
 `ant clean all`
 
-## Configure the add-on
+## Configure the plugin
 1. Log in to your SAP back office
 2. Go to BaseStore > Adyen. 
-This opens a page with settings for the Adyen add-on. 
+This opens a page with settings for the Adyen plugin. 
 3. Configure the settings by following the instructions below.
 
 ### Account settings
@@ -347,7 +347,7 @@ To test whether notifications have been configured correctly:
 6. Select Test to run the test. You can use the  icon to see the details of the test notification that was sent.
 
 ### Point of sale (POS) settings
-To configure the add-on for in-person payments, fill out the following fields in your SAP back office:
+To configure the plugin for in-person payments, fill out the following fields in your SAP back office:
 
 _**POS Merchant Account**_ - The name of your Adyen merchant account for which the point of sale transactions will be processed. You can find this in the upper-right corner of your [Customer Area](https://ca-test.adyen.com/). This can be the same merchant account that you added under Account settings.
 
