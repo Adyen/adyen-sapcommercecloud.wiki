@@ -346,7 +346,7 @@ To test whether notifications have been configured correctly:
 5. Select the notifications you want to test.
 6. Select Test to run the test. You can use the  icon to see the details of the test notification that was sent.
 
-## Point of sale (POS) settings
+### Point of sale (POS) settings
 To configure the add-on for in-person payments, fill out the following fields in your SAP back office:
 
 _**POS Merchant Account**_ - The name of your Adyen merchant account for which the point of sale transactions will be processed. You can find this in the upper-right corner of your [Customer Area](https://ca-test.adyen.com/). This can be the same merchant account that you added under Account settings.
