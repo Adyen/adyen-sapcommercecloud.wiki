@@ -51,21 +51,136 @@ Before you can use new payment methods, you need to add them to your account:
 
 Payment method | Countries | Available
 -- | -- | --
-American Express | International |  
-Bancontact(via the card component) | BE |  
-Bancontact(its own component) | BE |  
-CARNET | MX |  
-Cartes Bancaires | FR |  
-China UnionPay | International |  
-Diners | International |  
-Discover | International |  
-Elo | BR |  
-Hipercard | BR |  
-JCB | International |  
-Maestro | International |  
-Mastercard | International |  
-Troy | TR |  
-Visa | International |  
+American Express | International |  Y
+Bancontact(via the card component) | BE |  Y
+Bancontact(its own component) | BE |  N
+CARNET | MX |  Y
+Cartes Bancaires | FR |  Y
+China UnionPay | International |  Y
+Diners | International |  Y
+Discover | International |  Y
+Elo | BR |  Y
+Hipercard | BR |  Y
+JCB | International |  Y
+Maestro | International |  Y
+Mastercard | International |  Y
+Troy | TR |  Y
+Visa | International |  Y
+
+<h2 class="no-border" id="cash-and-atm" style="box-sizing: border-box; font-size: 24px; line-height: 32px; margin: 0px 0px 24px; padding: 16px 0px 0px; clear: both; font-weight: 600; position: relative; border-top: none; color: rgb(32, 48, 76); font-family: fakt, -apple-system, blinkmacsystemfont, &quot;Segoe UI&quot;, roboto, oxygen, ubuntu, cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Cash and ATM<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://docs-admin.is.adyen.com/plugins/hybris/supported-payment-methods#cash-and-atm" data-element="mini-toc-hashed-url" style="box-sizing: border-box; background-color: transparent; color: rgb(0, 102, 255); cursor: pointer; text-decoration: none; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h2>
+
+Payment method | Countries | Available
+-- | -- | --
+7-Eleven (Malaysia) | MY |  N
+Alfamart Indonesian convenience stores | ID | N 
+Boleto | BR |  N
+ePay | MY |  N
+Indomaret Indonesian convenience stores | ID |  N
+Indonesian bank transfer | ID |  N
+Japanese convenience stores | JP |  N
+Multibanco | PT |  N
+OXXO | MX |  N
+Pay-easy /Japanese ATM | JP |  N
+Pays buy (Tesco Lotus) | TH |  N
+Philippines convenience stores | PH |  N
+PhilippinesOver the counter bank& ATM | PH |  N
+Russian cash terminals | RU |  N
+
+<h2 class="no-border" id="direct-debit" style="box-sizing: border-box; font-size: 24px; line-height: 32px; margin: 0px 0px 24px; padding: 16px 0px 0px; clear: both; font-weight: 600; position: relative; border-top: none; color: rgb(32, 48, 76); font-family: fakt, -apple-system, blinkmacsystemfont, &quot;Segoe UI&quot;, roboto, oxygen, ubuntu, cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Direct Debit<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://docs-admin.is.adyen.com/plugins/hybris/supported-payment-methods#direct-debit" data-element="mini-toc-hashed-url" style="box-sizing: border-box; background-color: transparent; color: rgb(0, 102, 255); cursor: pointer; text-decoration: none; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h2>
+
+Payment method | Countries | Available
+-- | -- | --
+ACH Direct Debit | US |  N
+BACS Direct Debit | GB |  N
+SEPA Direct Debit | Eurozone |  Y
+
+<h2 class="no-border" id="online-banking" style="box-sizing: border-box; font-size: 24px; line-height: 32px; margin: 0px 0px 24px; padding: 16px 0px 0px; clear: both; font-weight: 600; position: relative; border-top: none; color: rgb(32, 48, 76); font-family: fakt, -apple-system, blinkmacsystemfont, &quot;Segoe UI&quot;, roboto, oxygen, ubuntu, cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Online banking<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://docs-admin.is.adyen.com/plugins/hybris/supported-payment-methods#online-banking" data-element="mini-toc-hashed-url" style="box-sizing: border-box; background-color: transparent; color: rgb(0, 102, 255); cursor: pointer; text-decoration: none; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h2>
+
+Payment method | Countries | Available
+-- | -- | --
+Alfa-Click | RU |  N
+BLIK | PL |  N
+EPS | AT |  Y
+giropay | DE |  Y
+iDEAL | NL |  Y
+Interac Online | CA |  Y
+Japanese online banking | JP |  N
+Online bankingIndia | IN |  N
+Koreanonline banking | KR |  N
+Malaysian online banking | MY |  N
+MB WAY | PT |  Y
+Philippines online banking | PH |  N
+Pix | BR |  Y
+Polish online banking (Dotpay) | PL |  Y
+Promsvyazbankonline | RU |  N
+Sberbank online | RU |  N
+Sofort | AT, BE, CH,DE, ES, GB,IT, NL, PL |  Y
+Klarna -Pay now | AT, BE, CH,DE, ES, GB,IT, NL, PL, SE |  Y
+Thai online banking | TH |  N
+Trustly | DK, FI, NO, SE, and more. |  Y
+Vietnamese online banking through MoMo ATM | VN |  N
+
+* Trustly is supported in more European countries. Contact [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) for more information.
+
+
+<h2 class="no-border" id="buy-now-pay-later" style="box-sizing: border-box; font-size: 24px; line-height: 32px; margin: 0px 0px 24px; padding: 16px 0px 0px; clear: both; font-weight: 600; position: relative; border-top: none; color: rgb(32, 48, 76); font-family: fakt, -apple-system, blinkmacsystemfont, &quot;Segoe UI&quot;, roboto, oxygen, ubuntu, cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Buy Now Pay Later<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://docs-admin.is.adyen.com/plugins/hybris/supported-payment-methods#buy-now-pay-later" data-element="mini-toc-hashed-url" style="box-sizing: border-box; background-color: transparent; color: rgb(0, 102, 255); cursor: pointer; text-decoration: none; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h2>
+
+Payment method | Countries | Available
+-- | -- | --
+3x 4x Oney | FR, ES |  Y
+Affirm | US |  Y
+Afterpay | AU, CA, NZ, US |  Y
+Clearpay | GB |  Y
+Klarna - Pay later | AT, CH, DE, DK, FI, GB, NL, NO, SE, US |  Y
+Klarna - Pay over time | AT, AU, CH, DE, DK, FI, GB, NO, SE, US |  Y
+PayBright | CA |  Y
+RatePay | AT, CH, DE, NL |  N
+Zip | AU |  N
+
+
+<h2 class="no-border" id="prepaid-and-gift-cards" style="box-sizing: border-box; font-size: 24px; line-height: 32px; margin: 0px 0px 24px; padding: 16px 0px 0px; clear: both; font-weight: 600; position: relative; border-top: none; color: rgb(32, 48, 76); font-family: fakt, -apple-system, blinkmacsystemfont, &quot;Segoe UI&quot;, roboto, oxygen, ubuntu, cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Prepaid and gift cards<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://docs-admin.is.adyen.com/plugins/hybris/supported-payment-methods#prepaid-and-gift-cards" data-element="mini-toc-hashed-url" style="box-sizing: border-box; background-color: transparent; color: rgb(0, 102, 255); cursor: pointer; text-decoration: none; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h2>
+
+Payment method | Countries | Available
+-- | -- | --
+Gift cards | International |  Y
+PaySafeCard | International |  N
+
+<h2 class="no-border" id="wallets" style="box-sizing: border-box; font-size: 24px; line-height: 32px; margin: 0px 0px 24px; padding: 16px 0px 0px; clear: both; font-weight: 600; position: relative; border-top: none; color: rgb(32, 48, 76); font-family: fakt, -apple-system, blinkmacsystemfont, &quot;Segoe UI&quot;, roboto, oxygen, ubuntu, cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Wallets<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://docs-admin.is.adyen.com/plugins/hybris/supported-payment-methods#wallets" data-element="mini-toc-hashed-url" style="box-sizing: border-box; background-color: transparent; color: rgb(0, 102, 255); cursor: pointer; text-decoration: none; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h2>
+
+Payment method | Countries | Available
+-- | -- | --
+African eWalletsand eBanking | GH, KE,TZ, UG |  N
+Alipay | CN |  N
+Alipay HK | HK |  N
+Amazon Pay | Depends on business location |  Y
+Apple Pay | International |  Y
+Bancontact mobile | BE |  Y
+DANA | ID |  N
+Doku wallet | ID |  N
+GCash | PH |  N
+GrabPay | MY, PH, SG |  N
+Google Pay | International |  Y
+KakaoPay | KR |  N
+Masterpass | International |  N
+MobilePay | DK, FI |  N
+MOLPay | International |  Y
+MoMo Wallet | VN |  N
+PayCo | KR |  N
+PayMaya | PH |  N
+Paytm | IN |  N
+PayPal | International |  Y
+Qiwi | KZ, RU, UA |  N
+Swish | SE |  N
+Samsung Pay | International |  N
+Twint | CH |  N
+Vipps | NO |  N
+Visa Click to Pay | AU, BR, FR, GB, HK, IE, PL, SG, SP |  N
+Wallets India | IN |  N
+WebMoney | RU |  N
+WeChatPay | CN |  N
+Yandex Money | RU |  N
+
+
 
 
 
