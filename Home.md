@@ -8,8 +8,7 @@ If you want to offer PayPal as a payment method, you have to use plugin version 
 
 This documentation reflects the latest version of the plugin. You can find the latest version on [GitHub](https://github.com/Adyen/adyen-hybris/tree/master). Our plugin supports the following:
 
-SAP version 6.0 or later.
-SAP version 1905 (only available in plugin version 6.4.0 or later).
+SAP version 1905 or later.
 We cannot offer support if you are not using the default SAP checkout. We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
 
 Keep track of the custom code added to your integration.
@@ -162,7 +161,7 @@ MOLPay | International |  Y
 MoMo Wallet | VN |  N
 PayCo | KR |  N
 PayMaya | PH |  N
-Paytm | IN |  N
+Paytm | IN |  Y
 PayPal | International |  Y
 Qiwi | KZ, RU, UA |  N
 Swish | SE |  N
@@ -170,7 +169,8 @@ Samsung Pay | International |  N
 Twint | CH |  N
 Vipps | NO |  N
 Visa Click to Pay | AU, BR, FR, GB, HK, IE, PL, SG, SP |  N
-Wallets India | IN |  N
+Wallets India | IN |  Y
+UPI | IN |  Y
 WebMoney | RU |  N
 WeChatPay | CN |  N
 Yandex Money | RU |  N
@@ -261,6 +261,8 @@ _**Adyen Test mode**_ - Select True if you are using the Adyen test environment,
 
 _**Enable Guest Checkout Tokenization**_ - Select True if you want to enable tokenization of card payment details of guest users. Default is false. 
 
+_**Region selector**	_ - The region selected for your merchant data center.
+
 ### API settings
 For authenticating API requests from your SAP back office, you need to set up an API key. 
 
@@ -278,6 +280,7 @@ Then fill out the following fields in your SAP back office:
 _**API Endpoint URL Prefix**_ - Enter the URL prefix [random]-[company name] from your Adyen live [Customer Area](https://ca-live.adyen.com/) > Account > API URLs. For more information, refer to [Checkout endpoints](https://docs.adyen.com/development-resources/live-endpoints).
 
 _**Web Service User API Key**	_ - The API key from your Adyen [Customer Area](https://ca-test.adyen.com/).
+
 
 ### Client key settings
 When using the plugin on versions 9.0.0 and above, you need to set up [client key](https://docs.adyen.com/development-resources/client-side-authentication) for client-side authentication. The client key is linked to your API credential and a list of domains from which we expect to get your client-side requests.
