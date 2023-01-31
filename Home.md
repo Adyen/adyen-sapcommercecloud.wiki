@@ -56,7 +56,6 @@ Hipercard | BR
 JCB | International
 Maestro | International
 Mastercard | International
-Troy | TR 
 Visa | International
 Dankort | DK
 Hipercard | BR 
