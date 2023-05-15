@@ -18,25 +18,25 @@
 
 [Go-live checklist](https://github.com/Adyen/adyen-hybris/wiki#go-live-checklist)
 
-[Upgrade the add-on](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#upgrade-the-add-on)
+[Upgrade the add-on](https://github.com/Adyen/adyen-hybris/wiki#upgrade-the-add-on)
 
-[Extra configuration steps for India merchants](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#extra-configuration-steps-for-india-merchants)
+[Extra configuration steps for India merchants](https://github.com/Adyen/adyen-hybris/wiki#extra-configuration-steps-for-india-merchants)
 
-### [Checkout Flow](https://github.com/Adyen/adyen-hybris/wiki/Checkout-Flow)
+### [Checkout Flow](https://github.com/Adyen/adyen-hybris/wiki#Checkout-Flow)
 
-[Default Flow](https://github.com/Adyen/adyen-hybris/wiki/Checkout-Flow#default-flow)
+[Default Flow](https://github.com/Adyen/adyen-hybris/wiki#default-flow)
 
-[Checkout Image](https://github.com/Adyen/adyen-hybris/wiki/Checkout-Flow#checkout-image)
+[Checkout Image](https://github.com/Adyen/adyen-hybris/wiki#checkout-image)
 
-[Payment Flow Diagram](https://github.com/Adyen/adyen-hybris/wiki/Checkout-Flow#payment-flow-diagram)
+[Payment Flow Diagram](https://github.com/Adyen/adyen-hybris/wiki#payment-flow-diagram)
 
-### [Order Management , Notifications and Events](https://github.com/Adyen/adyen-hybris/wiki/Order-Management-,-Notifications-and-Events)
+### [Order Management , Notifications and Events](https://github.com/Adyen/adyen-hybris/wiki#Order-Management-,-Notifications-and-Events)
 
-[Order Management](https://github.com/Adyen/adyen-hybris/wiki/Order-Management-,-Notifications-and-Events#order-management)
+[Order Management](https://github.com/Adyen/adyen-hybris/wiki#order-management)
 
-[Payment Pending](https://github.com/Adyen/adyen-hybris/wiki/Order-Management-,-Notifications-and-Events#payment-pending)
+[Payment Pending](https://github.com/Adyen/adyen-hybris/wiki#payment-pending)
 
-[Authorisation](https://github.com/Adyen/adyen-hybris/wiki/Order-Management-,-Notifications-and-Events#authorisation)
+[Authorisation](https://github.com/Adyen/adyen-hybris/wiki#authorisation)
 
 [Capture + partial](https://github.com/Adyen/adyen-hybris/wiki/Order-Management-,-Notifications-and-Events#capture--partial-capture)
 
