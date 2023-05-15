@@ -6,7 +6,7 @@
   
 [Supported Payment Methods](https://github.com/Adyen/adyen-hybris/wiki#supported-payment-methods)
 
-### [Installation Instructions](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions)
+### [Installation Instructions](https://github.com/Adyen/adyen-hybris/wiki#installation-instructions)
   
 [Before you begin](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#before-you-begin)
   
