@@ -8,15 +8,15 @@
 
 ### [Installation Instructions](https://github.com/Adyen/adyen-hybris/wiki#installation-instructions)
   
-[Before you begin](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#before-you-begin)
+[Before you begin](https://github.com/Adyen/adyen-hybris/wiki#before-you-begin)
   
-[Installing the Add-on](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#installing-the-add-on)
+[Installing the Add-on](https://github.com/Adyen/adyen-hybris/wiki#installing-the-add-on)
 
-[Configuring the add-on](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#configuring-the-add-on)
+[Configuring the add-on](https://github.com/Adyen/adyen-hybris/wiki#configuring-the-add-on)
 
-[Setting up the OCC extension](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#set-up-the-occ-extension)
+[Setting up the OCC extension](https://github.com/Adyen/adyen-hybris/wiki#set-up-the-occ-extension)
 
-[Go-live checklist](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#go-live-checklist)
+[Go-live checklist](https://github.com/Adyen/adyen-hybris/wiki#go-live-checklist)
 
 [Upgrade the add-on](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#upgrade-the-add-on)
 
