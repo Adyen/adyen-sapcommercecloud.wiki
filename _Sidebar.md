@@ -1,6 +1,6 @@
-### [Introduction](https://github.com/adyen/adyen/wiki)
+### [Introduction](https://github.com/Adyen/adyen-hybris/wiki)
   
-[Supported Versions](https://github.com/adyen/adyen/wiki#supported-versions)
+[Supported Versions](https://github.com/Adyen/adyen-hybris/wiki#supported-versions)
   
 [Supported Features](https://github.com/e2y/adyen/wiki#supported-features)
   
