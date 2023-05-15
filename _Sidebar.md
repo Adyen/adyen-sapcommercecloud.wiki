@@ -2,7 +2,7 @@
   
 [Supported Versions](https://github.com/Adyen/adyen-hybris/wiki#supported-versions)
   
-[Supported Features](https://github.com/Adyen/adyen-hybris/wiki#supported-features)
+[Supported Features](https://github.com/Adyen/adyen-hybris/wiki#features)
   
 [Supported Payment Methods](https://github.com/Adyen/adyen-hybris/wiki#supported-payment-methods)
 
