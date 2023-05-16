@@ -6,21 +6,21 @@
   
 [Supported Payment Methods](https://github.com/Adyen/adyen-hybris/wiki#supported-payment-methods)
 
-### [Installation Instructions](https://github.com/Adyen/adyen-hybris/wiki#installation-instructions)
+### [Installation Instructions](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions)
   
-[Before you begin](https://github.com/Adyen/adyen-hybris/wiki#before-you-begin)
+[Before you begin](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#before-you-begin)
   
-[Installing the Add-on](https://github.com/Adyen/adyen-hybris/wiki#installing-the-add-on)
+[Installing the Add-on](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#installing-the-add-on)
 
-[Configuring the add-on](https://github.com/Adyen/adyen-hybris/wiki#configuring-the-add-on)
+[Configuring the add-on](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#configuring-the-add-on)
 
-[Setting up the OCC extension](https://github.com/Adyen/adyen-hybris/wiki#set-up-the-occ-extension)
+[Setting up the OCC extension](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#set-up-the-occ-extension)
 
-[Go-live checklist](https://github.com/Adyen/adyen-hybris/wiki#go-live-checklist)
+[Go-live checklist](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#go-live-checklist)
 
-[Upgrade the add-on](https://github.com/Adyen/adyen-hybris/wiki#upgrade-the-add-on)
+[Upgrade the add-on](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#upgrade-the-add-on)
 
-[Extra configuration steps for India merchants](https://github.com/Adyen/adyen-hybris/wiki#extra-configuration-steps-for-india-merchants)
+[Extra configuration steps for India merchants](https://github.com/Adyen/adyen-hybris/wiki/Installation-Instructions#extra-configuration-steps-for-india-merchants)
 
 ### [Checkout Flow](https://github.com/Adyen/adyen-hybris/wiki/Checkout-Flow)
 
