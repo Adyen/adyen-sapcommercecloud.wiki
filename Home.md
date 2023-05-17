@@ -77,7 +77,7 @@ SEPA Direct Debit | Eurozone
 
 Payment method | Countries
 -- | -- 
-EPS | AT 
+EPS **[(*)](https://github.com/Adyen/adyen-hybris/wiki#-payment-method-is-currently-under-maintenance)** | AT 
 giropay | DE
 iDEAL | NL
 Interac Online | CA
@@ -103,8 +103,8 @@ Afterpay | AU, CA, NZ, US
 Clearpay | GB
 Klarna - Pay later | AT, CH, DE, DK, FI, GB, NL, NO, SE, US
 Klarna - Pay over time | AT, AU, CH, DE, DK, FI, GB, NO, SE, US
-PayBright | CA 
-RatePay | AT, CH, DE, NL
+PayBright **[(*)](https://github.com/Adyen/adyen-hybris/wiki#-payment-method-is-currently-under-maintenance)** | CA 
+RatePay **[(*)](https://github.com/Adyen/adyen-hybris/wiki#-payment-method-is-currently-under-maintenance)** | AT, CH, DE, NL
 
 
 <h3 class="no-border" id="prepaid-and-gift-cards" style="box-sizing: border-box; font-size: 24px; line-height: 32px; margin: 0px 0px 24px; padding: 16px 0px 0px; clear: both; font-weight: 600; position: relative; border-top: none; color: rgb(32, 48, 76); font-family: fakt, -apple-system, blinkmacsystemfont, &quot;Segoe UI&quot;, roboto, oxygen, ubuntu, cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Prepaid and gift cards<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://docs-admin.is.adyen.com/plugins/hybris/supported-payment-methods#prepaid-and-gift-cards" data-element="mini-toc-hashed-url" style="box-sizing: border-box; background-color: transparent; color: rgb(0, 102, 255); cursor: pointer; text-decoration: none; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h2>
@@ -121,7 +121,7 @@ Amazon Pay | Depends on business location
 Apple Pay | International
 Bancontact mobile(via card component) | BE 
 Google Pay | International
-MOLPay | International 
+MOLPay **[(*)](https://github.com/Adyen/adyen-hybris/wiki#-payment-method-is-currently-under-maintenance)** | International 
 Paytm | IN
 PayPal | International
 Wallets India | IN 
