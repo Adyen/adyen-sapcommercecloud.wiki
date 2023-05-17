@@ -127,3 +127,5 @@ PayPal | International
 Wallets India | IN 
 UPI | IN
 
+#### (*) Payment method is currently under maintenance.
+
