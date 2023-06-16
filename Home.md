@@ -86,9 +86,11 @@ MB WAY | PT
 Pix | BR 
 Polish online banking (Dotpay) | PL
 Sofort | AT, BE, CH,DE, ES, GB,IT, NL, PL
-Klarna -Pay now | AT, BE, CH,DE, ES, GB,IT, NL, PL, SE
+Klarna -Pay now | AT, BE, CH, DE, ES, GB,IT, NL, PL, SE
 Thai online banking | TH
 Trustly | DK, FI, NO, SE, and more.
+Bizum | ES
+KCP (Korea Cyber Payment) | KR
 
 * Trustly is supported in more European countries. Contact [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) for more information.
 
