@@ -91,6 +91,8 @@ Thai online banking | TH
 Trustly | DK, FI, NO, SE, and more.
 Bizum | ES
 KCP (Korea Cyber Payment) | KR
+Blik | PL
+Twint | CH
 
 * Trustly is supported in more European countries. Contact [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) for more information.
 
@@ -105,6 +107,7 @@ Afterpay | AU, CA, NZ, US
 Clearpay | GB
 Klarna - Pay later | AT, CH, DE, DK, FI, GB, NL, NO, SE, US
 Klarna - Pay over time | AT, AU, CH, DE, DK, FI, GB, NO, SE, US
+Alma | FR
 PayBright **(*)** | CA 
 RatePay **(*)** | AT, CH, DE, NL
 
