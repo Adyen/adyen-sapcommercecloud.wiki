@@ -92,7 +92,7 @@ Trustly | DK, FI, NO, SE, and more.
 Bizum | ES
 KCP (Korea Cyber Payment) | KR
 Blik | PL
-Twint | CH
+TWINT | CH
 
 * Trustly is supported in more European countries. Contact [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) for more information.
 
