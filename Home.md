@@ -131,6 +131,7 @@ Paytm | IN
 PayPal | International
 Wallets India | IN 
 UPI | IN
+ClickToPay | International
 
 #### (*) Payment method is currently under maintenance.
 
