@@ -1,4 +1,4 @@
-How to upgrade the Adyen plugin for SAP Commerce Cloud, add an extension to a running installation, and what changes from 13.5.x to 13.6.0. For a new installation see [Installation](Installation).
+How to upgrade the Adyen plugin for SAP Commerce Cloud, add an extension to a running installation, and what changes from 13.5.x to 13.6.0 and from 13.6.x to 13.7.0. For a new installation see [Installation](Installation).
 
 ## Before you upgrade
 
@@ -38,6 +38,87 @@ How to upgrade the Adyen plugin for SAP Commerce Cloud, add an extension to a ru
 | `adyensubscriptionconnector` | Needs `commercewebservices`; also install `adyenv6backoffice`. Essential data creates three cron jobs (every update resets their schedules) and sets an empty duplicate-subscription rule of existing base stores to `SAME_PRODUCT`. The Composable Storefront My Subscriptions page is imported by hand ([Composable Storefront](Composable-Storefront)). |
 | `adyenrecurlyconnector`, `adyenchargebeeconnector` | Need `adyensubscriptionconnector`. Configure base store and billing-platform webhook ([Subscription Billing](Subscription-Billing)). |
 | `adyensubscriptionb2caddon` | A system update does not create the My Subscriptions page (the storefront's initial-data import does). Import the add-on's `import/contentCatalogs/template/cms-content.impex` in the HAC, with `$contentCatalog=<your-content-catalog-id>` and `$addonExtensionName=adyensubscriptionb2caddon` defined above its content. |
+
+## Upgrading from 13.6.x to 13.7.0
+
+### Webhook HMAC key stored encrypted
+
+`BaseStore.adyenNotificationHMACKey` is now an encrypted attribute, like `adyenAPIKey` and `adyenNotificationPassword`. Keys saved by earlier releases are clear text in the database. An essential-data step of `adyenv6core` encrypts them during the system update (procedure step 7), so there is nothing to re-enter by hand.
+
+- **Select Recommended (essential) data** in the system update. The type change and the encryption step run in the same update. In between, a clear-text key cannot be read: webhooks get HTTP 500 and are not acknowledged, and Adyen retries them later. Do not run a type-only update.
+- **On SAP Commerce Cloud**, deploy with a mode that runs the system update with essential data (**Migrate data**).
+- **The step is idempotent.** It skips stores without a key and keys that are already encrypted. A key that is encrypted but does not decrypt with this installation's key is left unchanged and logged as a warning: this happens when a database is copied from an environment with a different `symmetric.key.file`. Regenerate that store's key (see the fallback below).
+
+**Column change (recommended).** An encrypted 64-character key takes 134 characters (key id, `:`, initialization vector and ciphertext), so it fits the existing 255-character column and the step works without it. Widen the column to the 1,024 characters of the other encrypted attributes anyway. New databases already have the new type. The change can run before or after the system update, with the server running or stopped; take a backup first.
+
+Run the script for your database. It shows the current type, changes it and shows the new type; when the first query already reports 1024, skip the `ALTER`. Add your `db.tableprefix` to the table name if set; on MySQL on Linux table names are case-sensitive (check with `SHOW TABLES LIKE '%asestore'`).
+
+```sql
+-- MySQL
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE table_schema = DATABASE() AND LOWER(table_name) = 'basestore' AND LOWER(column_name) = 'p_adyennotificationhmackey';
+ALTER TABLE BaseStore MODIFY COLUMN p_adyennotificationhmackey VARCHAR(1024);
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE table_schema = DATABASE() AND LOWER(table_name) = 'basestore' AND LOWER(column_name) = 'p_adyennotificationhmackey';
+
+-- SQL Server
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE LOWER(table_name) = 'basestore' AND LOWER(column_name) = 'p_adyennotificationhmackey';
+ALTER TABLE BaseStore ALTER COLUMN p_adyennotificationhmackey NVARCHAR(1024) NULL;
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE LOWER(table_name) = 'basestore' AND LOWER(column_name) = 'p_adyennotificationhmackey';
+
+-- PostgreSQL
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE table_name = 'basestore' AND column_name = 'p_adyennotificationhmackey';
+ALTER TABLE basestore ALTER COLUMN p_adyennotificationhmackey TYPE VARCHAR(1024);
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE table_name = 'basestore' AND column_name = 'p_adyennotificationhmackey';
+
+-- Oracle
+SELECT data_type, char_length FROM user_tab_columns
+ WHERE table_name = 'BASESTORE' AND column_name = 'P_ADYENNOTIFICATIONHMACKEY';
+ALTER TABLE BaseStore MODIFY (p_adyennotificationhmackey VARCHAR2(1024 CHAR));
+SELECT data_type, char_length FROM user_tab_columns
+ WHERE table_name = 'BASESTORE' AND column_name = 'P_ADYENNOTIFICATIONHMACKEY';
+
+-- SAP HANA
+SELECT data_type_name, length FROM sys.table_columns
+ WHERE schema_name = CURRENT_SCHEMA AND table_name = 'BASESTORE' AND column_name = 'P_ADYENNOTIFICATIONHMACKEY';
+ALTER TABLE BaseStore ALTER (p_adyennotificationhmackey NVARCHAR(1024));
+SELECT data_type_name, length FROM sys.table_columns
+ WHERE schema_name = CURRENT_SCHEMA AND table_name = 'BASESTORE' AND column_name = 'P_ADYENNOTIFICATIONHMACKEY';
+
+-- HSQLDB (development)
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE LOWER(table_name) = 'basestore' AND LOWER(column_name) = 'p_adyennotificationhmackey';
+ALTER TABLE BaseStore ALTER COLUMN p_adyennotificationhmackey VARCHAR(1024);
+SELECT data_type, character_maximum_length FROM information_schema.columns
+ WHERE LOWER(table_name) = 'basestore' AND LOWER(column_name) = 'p_adyennotificationhmackey';
+```
+
+SQL Server and SAP HANA keep their Unicode types, as for the 13.6.0 change. On MySQL, `MODIFY COLUMN` resets the column's character set to the table default; that is the default the platform used when it created the column.
+
+**Check the result.**
+
+1. The console log of the system update has one line `Webhook HMAC key encryption: N base stores migrated, ...`. It also reports stores that were already encrypted, had no key, are encrypted but unreadable, or failed. Every store with a webhook should count as migrated or already encrypted. If the log shows `Webhook HMAC key encryption skipped: BaseStore.adyenNotificationHMACKey is not an encrypted attribute yet` instead, the type system was not updated in that run: run the update again with **Update running system** selected.
+2. This query returns no rows. It lists stores whose key is still clear text, without showing the key. A store listed with an empty key has no key at all and can be ignored.
+
+   ```sql
+   SELECT p_uid FROM BaseStore
+   WHERE p_adyennotificationhmackey IS NOT NULL
+     AND p_adyennotificationhmackey NOT LIKE '%:%';
+   ```
+
+3. Reset the Backoffice configuration (procedure step 8). In the base store's **Adyen Configuration** tab the HMAC key is now a masked password field. Like **Notification Password**, it shows an empty field after saving: that does not mean the key was lost, and saving the store without typing in the field keeps the stored key.
+4. Send a test notification from the Customer Area (**Developers > Webhooks**, select the webhook, **Test configuration**). It must be accepted. Then place a test order and check that its `AUTHORISATION` webhook updates the order.
+
+**Fallback.** If a store's key cannot be recovered, generate a new HMAC key and save it on the base store. You can do this in the Customer Area (edit the webhook, **Generate new HMAC key**), with the Management API `generateHmac` endpoint of the webhook, or with the webhook step of the Adyen Cockpit store setup, which saves the new key for you. Until the store has the new key, webhooks signed with it are rejected and Adyen retries them.
+
+### Behavior changes
+
+- **Adyen tabs for administrators only.** The base store tabs **Adyen Configuration** and the subscription billing tab (sections **Subscription Platform**, **Recurly Config** and **Chargebee Config**) are shown only to the `admin` user and to users whose active Backoffice role is `backofficeadministratorrole`. Other users, including those with write access to `BaseStore`, no longer see them. This hides the tabs only: access to the attributes themselves (advanced search columns, list views, exports) is still governed by the type and attribute permissions of `BaseStore`. Reset the Backoffice configuration after the upgrade (procedure step 8). Backoffice matches these contexts against the user and the active role, never against user groups: an administrator with several roles sees the tabs only while `backofficeadministratorrole` is the active role. If you added your own context to these tabs, give it the same `principal="admin,backofficeadministratorrole"`, or the tab stays visible to everyone.
+- **Live endpoint prefix.** Saving a base store now rejects an `adyenAPIEndpointPrefix` that is not the bare prefix shown in the Customer Area (**Developers > API URLs**, format `[random]-[company name]`). Rejected values contain a scheme, a colon, a dot, a slash, whitespace or `-checkout-live`, for example `https://...-checkout-live.adyenpayments.com`. This applies in Backoffice, custom code and ImpEx (unless `impex.legacy.mode=true`, which skips interceptors). An empty value is still accepted (test mode). A stored invalid value is reported only when the field is changed, so fix it before going live.
 
 ## Upgrading from 13.5.x to 13.6.0
 
